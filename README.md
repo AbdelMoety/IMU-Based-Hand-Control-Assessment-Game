@@ -16,9 +16,6 @@ By leveraging the built-in sensors of a smartphone, the system translates physic
 ### Game Environment
 ![Gameplay](screen_shots\gamePlay.png)
 
-### Mobile Control (IMU Input)
-<!-- INSERT IMAGE SHOWING PHONE CONTROL / SETUP -->
-
 ---
 
 ## ⚙️ How It Works
