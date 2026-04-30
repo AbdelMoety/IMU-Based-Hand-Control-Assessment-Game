@@ -14,7 +14,7 @@ By leveraging the built-in sensors of a smartphone, the system translates physic
 ## 🎮 Demo
 
 ### Game Environment
-![Gameplay](screen_shots\gamePlay.png)
+![Gameplay](screen_shots/gamePlay.png)
 
 ---
 
